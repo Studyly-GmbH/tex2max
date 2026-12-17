@@ -4,6 +4,8 @@ updates:
   - package-ecosystem: npm
     directory: /
     target-branch: testing
+    assignees:
+      - MartinSchmidtStudyly
     # The default "/" would put slashes into the branch name, unlike our own branches
     pull-request-branch-name:
       separator: '-'
@@ -32,6 +34,8 @@ updates:
   - package-ecosystem: github-actions
     directory: /
     target-branch: testing
+    assignees:
+      - MartinSchmidtStudyly
     # The default "/" would put slashes into the branch name, unlike our own branches
     pull-request-branch-name:
       separator: '-'
