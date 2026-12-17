@@ -19,5 +19,8 @@ if [ -z "${BRANCH_NAME}" ] || \
     exit 0
 fi
 
+# Dependabot branches contain "/", which would end the sed expression early and abort the commit
+ESCAPED_BRANCH_NAME=$(printf '%s' "$BRANCH_NAME" | sed -e 's/[&/]/\\&/g')
+
 # prepend branchname to commit message
-sed -i.bak -e "1s/^/$BRANCH_NAME: /" $1
+sed -i.bak -e "1s/^/$ESCAPED_BRANCH_NAME: /" "$1"
