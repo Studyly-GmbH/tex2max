@@ -9,7 +9,7 @@ updates:
       separator: '-'
     schedule:
       interval: weekly
-      day: monday
+      day: thursday
       time: '06:00'
       timezone: Europe/Vienna
     # Must stay > min-release-age in .npmrc, otherwise npm rejects the version Dependabot picked
@@ -37,7 +37,7 @@ updates:
       separator: '-'
     schedule:
       interval: weekly
-      day: monday
+      day: thursday
       time: '06:00'
       timezone: Europe/Vienna
     groups:
